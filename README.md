@@ -41,6 +41,14 @@ Keyboard launcher whose settings live in files (macOS).
 brew install --cask cyberneura/tap/flintkey
 ```
 
+### Stashling
+
+Clipboard history in the menu bar; ⌥⌘V opens it and a click pastes into the app you were using (macOS).
+
+```shell
+brew install --cask cyberneura/tap/stashling
+```
+
 ### Mullion
 
 Frameless browser window for leaving a page playing (macOS).
