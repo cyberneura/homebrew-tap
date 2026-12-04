@@ -1,6 +1,6 @@
 cask "runandlog" do
-  version "0.12.0"
-  sha256 "bb9e73f1506bab967b848b87a2316add9484f3e049f1c1793d8b662c80b017bb"
+  version "0.13.0"
+  sha256 "b97bdc12ddbe8925f11d8899eda050fdea2c5eaac64bd10470f47279f0fc54fe"
 
   url "https://github.com/cyberneura/runandlog/releases/download/v#{version}/runandlog-v#{version}-aarch64-apple-darwin.tar.gz"
   name "Run and Log"
