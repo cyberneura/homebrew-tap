@@ -1,6 +1,6 @@
 cask "arcvault" do
-  version "0.2.3"
-  sha256 "947bb83dac6759f5e27f85bf0b61b988abf0c23a0f30fd2fd819f37f2c9ff427"
+  version "0.3.0"
+  sha256 "c7bd5de858331ce070988b65acdf2ebb5b9cbbb565c15340c9dc9d4937195f77"
 
   # tap のオーナー (cyberneura) と配布元のオーナー (ytyng) は違ってよい。
   # cask は URL を参照するだけで、リポジトリの所属は問わない。
