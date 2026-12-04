@@ -1,6 +1,6 @@
 cask "mullion" do
-  version "0.3.2"
-  sha256 "836d5ca1a8b1bd9623b3ae7ccc1350095a848c0f149ebb71800838a2336ea0a0"
+  version "0.4.0"
+  sha256 "fa903b659971fdf9c083223de5bd865fb2cfb032cb3d3fcfa01a43c8c2f06476"
 
   url "https://github.com/cyberneura/mullion/releases/download/v#{version}/mullion-#{version}-universal.dmg"
   name "Mullion"
