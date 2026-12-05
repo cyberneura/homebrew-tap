@@ -16,8 +16,10 @@ cask "kayoiji" do
   # silicon, so the release is built for arm64 alone.
   depends_on arch: :arm64
 
-  # An input method lives in ~/Library/Input Methods rather than /Applications.
-  input_method "Kayoiji.app"
+  # macOS keeps an input method usable while another app holds Secure Event Input only when it is
+  # installed in /Library/Input Methods. One in ~/Library/Input Methods is taken off the focused
+  # field, and keys stop reaching it even after "kana" selects it again.
+  input_method "Kayoiji.app", target: "/Library/Input Methods/Kayoiji.app"
 
   # The bundle identifier is the `identifier` in src-tauri/tauri.conf.json; Tauri keeps learned
   # conversions (learning.json) and settings (settings.toml, rules.toml) under it.
@@ -30,6 +32,8 @@ cask "kayoiji" do
   ]
 
   caveats <<~EOS
+    Kayoiji is installed in /Library/Input Methods, which needs an administrator password.
+
     Add Kayoiji as an input source before typing with it:
       System Settings > Keyboard > Input Sources > Edit > + > Japanese > Kayoiji
     If Kayoiji is not in the list, log out and log back in.
