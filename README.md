@@ -27,6 +27,7 @@ brew install --cask cyberneura/tap/piigrep
 ### Kayoiji
 
 Japanese input method that types Japanese and English without switching modes (macOS, Apple silicon).
+It is installed in /Library/Input Methods, so Homebrew asks for an administrator password.
 After installing, add Kayoiji in System Settings > Keyboard > Input Sources.
 
 ```shell
