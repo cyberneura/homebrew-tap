@@ -145,3 +145,12 @@ agents that need a human answer (macOS).
 ```shell
 brew install --cask cyberneura/tap/askdown
 ```
+
+### Midstile
+
+Window halves, maximize, tiling and off-screen window rescue, from the menu bar and
+global shortcuts. Needs the Accessibility permission (macOS).
+
+```shell
+brew install --cask cyberneura/tap/midstile
+```
