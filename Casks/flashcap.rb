@@ -1,6 +1,6 @@
 cask "flashcap" do
-  version "0.25.0"
-  sha256 "6f4efcfd58d75076f480df0b9f2c80d153ceadbd332b54d25c7aff3af2e149a0"
+  version "0.28.0"
+  sha256 "e290cce7a3909a30a871cae6dfd86007da9d3ec22b5de8bb4e7c15f81dea5459"
 
   url "https://github.com/cyberneura/flashcap/releases/download/v#{version}/Flashcap_#{version}_universal.dmg"
   name "Flashcap"
