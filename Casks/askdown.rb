@@ -1,6 +1,6 @@
 cask "askdown" do
-  version "0.5.2"
-  sha256 "d9fe3647706b9a7a711f352ba34f022ff9867fde9ae3f5efa15f99be9885a2ea"
+  version "0.5.3"
+  sha256 "737662e4c14cbeeaecaba976535b0de5caccd6720ad6ef61b890920fb4c62447"
 
   url "https://github.com/cyberneura/askdown/releases/download/v#{version}/askdown-v#{version}-aarch64-apple-darwin.tar.gz"
   name "askdown"
