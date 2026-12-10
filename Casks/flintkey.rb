@@ -1,6 +1,6 @@
 cask "flintkey" do
-  version "0.23.0"
-  sha256 "ef40796c322213cd467b813097292c3c4f700884f99c2deb3ed4c2c75ae583c4"
+  version "0.24.0"
+  sha256 "b59bc9803e1f83e3206a6ab1bf3c42190ea9bade22ff4d1d98f3df95bb9dff1d"
 
   url "https://github.com/cyberneura/flintkey/releases/download/v#{version}/Flintkey_#{version}_universal.dmg"
   name "Flintkey"
