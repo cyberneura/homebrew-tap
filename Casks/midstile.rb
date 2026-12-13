@@ -1,6 +1,6 @@
 cask "midstile" do
-  version "0.4.0"
-  sha256 "492d0d6bfc4076870be35cac41e4b1053be9f40f07ed10ce0e332e5dabc6c935"
+  version "0.5.0"
+  sha256 "2d051279742d89998d61d4381add23a44633fdd1e2ef673f8a762b54bfb91590"
 
   url "https://github.com/cyberneura/midstile/releases/download/v#{version}/Midstile-#{version}.dmg"
   name "Midstile"
