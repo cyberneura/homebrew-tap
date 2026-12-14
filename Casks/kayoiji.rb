@@ -1,6 +1,6 @@
 cask "kayoiji" do
-  version "0.18.0"
-  sha256 "25173540be12e9fee1144730680ef482f66bdfa2ac2470573badb4da5b1d4b0b"
+  version "0.19.0"
+  sha256 "078e9951150cd08f12d55666f6fb54f5f4db0b355bb788b2e875ff8fb838d2d1"
 
   url "https://github.com/cyberneura/kayoiji/releases/download/v#{version}/Kayoiji_#{version}_aarch64.zip"
   name "Kayoiji"
