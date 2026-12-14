@@ -1,25 +1,25 @@
 class Taskshoot < Formula
   desc "Taskshoot task operations CLI (AI-agent friendly)"
   homepage "https://taskshoot.com"
-  version "0.15.0"
+  version "0.16.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.15.0/taskshoot-aarch64-apple-darwin.tar.xz"
-      sha256 "8d08263ab484c7ca358786d752cfe74567f1f2052b771ca3c52615383f7fb65a"
+      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.16.0/taskshoot-aarch64-apple-darwin.tar.xz"
+      sha256 "f7f72229c648a8f987bf265ab4f2d8272815242bad7bf495cddca52d616ba2b0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.15.0/taskshoot-x86_64-apple-darwin.tar.xz"
-      sha256 "63932fe7800f600d791be7165e471f753de721370d3accfe3fbee9886256ce31"
+      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.16.0/taskshoot-x86_64-apple-darwin.tar.xz"
+      sha256 "e72a366ca81a94d78515e76e5931e486bd8a8ca008f446c48b2dbeb7df3cbfa3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.15.0/taskshoot-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fffc35dbc650c7db533e4a0741b6f58b4ff3d520f8779ef0c2452b9954a50557"
+      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.16.0/taskshoot-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d9e125c864947f051a7dfb966926af0954faa1b9c9b0a7e2f494d59d24ff9869"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.15.0/taskshoot-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e3a4a8b6f4c20669e44c7aa7cc721b95e711f52dad2b938d01d2aea725d0a747"
+      url "https://github.com/cyberneura/taskshoot-cli/releases/download/v0.16.0/taskshoot-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eafd1e6e32f2337a881669afa25a695906a5f9c786ea04dfca3ff3326edd48e5"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
