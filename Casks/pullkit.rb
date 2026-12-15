@@ -1,6 +1,6 @@
 cask "pullkit" do
-  version "0.4.0"
-  sha256 "126eae5584352cd5c262d4df288aa63802d7f8ea8ab02d5f89804e22c1323798"
+  version "0.5.0"
+  sha256 "40b69255e4e74bc32b1caef93e56de9e8fdb76064c9ba6719276dc9822ec6ce0"
 
   url "https://github.com/cyberneura/pullkit/releases/download/v#{version}/pullkit-v#{version}-aarch64-apple-darwin.tar.gz"
   name "Pullkit"
