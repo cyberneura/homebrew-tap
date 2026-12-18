@@ -1,6 +1,6 @@
 cask "killdeer" do
-  version "0.12.0"
-  sha256 "3f26fa759de7d4855b1005dde66a9c1281797f7495ae2e44eaa372f56542ecd0"
+  version "0.13.0"
+  sha256 "a6d8f4bdf956dda4d0476657db8bca0399c660609cf4866a3c7057843e29650f"
 
   url "https://github.com/cyberneura/killdeer/releases/download/v#{version}/Killdeer_#{version}_universal.dmg"
   name "Killdeer"
