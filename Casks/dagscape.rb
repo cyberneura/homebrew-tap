@@ -12,6 +12,8 @@ cask "dagscape" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Dagscape.app"
 
   zap trash: [
