@@ -14,6 +14,8 @@ cask "arcvault" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Arcvault.app"
 
   # bundle identifier (com.ytyng.arcvault) は tauri.conf.json の `identifier`

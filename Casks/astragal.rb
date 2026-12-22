@@ -12,6 +12,8 @@ cask "astragal" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   # tauri.conf.json の bundle.macOS.minimumSystemVersion が 11.0。
   depends_on macos: :big_sur
 
