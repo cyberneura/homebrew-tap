@@ -12,6 +12,8 @@ cask "flashcap" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Flashcap.app"
 
   # bundle identifier (com.cyberneura.flashcap) は tauri.conf.json の `identifier`

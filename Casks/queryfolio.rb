@@ -12,6 +12,8 @@ cask "queryfolio" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   app "Queryfolio.app"
 
   zap trash: [
