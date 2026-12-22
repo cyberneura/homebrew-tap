@@ -1,6 +1,6 @@
 cask "dagscape" do
-  version "0.10.0"
-  sha256 "34fa1f71b5f2cfa851a3991282fe94f53cb69ecfb726bcc72b835026e26c10f4"
+  version "0.10.1"
+  sha256 "b81650447fe3dff6ec4f7247cd416a73ee8d9fc43caad4ffb0acd4a45be762d7"
 
   url "https://github.com/cyberneura/dagscape/releases/download/v#{version}/Dagscape_#{version}_universal.dmg"
   name "Dagscape"
