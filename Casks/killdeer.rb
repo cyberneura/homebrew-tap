@@ -12,6 +12,8 @@ cask "killdeer" do
     strategy :github_latest
   end
 
+  auto_updates true
+
   # Package.swift declares .macOS(.v14), so anything older cannot run it.
   depends_on macos: :sonoma
 
