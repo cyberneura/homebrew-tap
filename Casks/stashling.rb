@@ -1,6 +1,6 @@
 cask "stashling" do
-  version "0.12.0"
-  sha256 "9b5fe4a7f4a803a8280f698ee12a315e35eaa091202823f200900d529405ce80"
+  version "0.14.0"
+  sha256 "86088f4a70f7c53cf3e5810554c13e9dab7a467e444f85306eb916e5b39cfabc"
 
   url "https://github.com/cyberneura/stashling/releases/download/v#{version}/Stashling_#{version}_universal.dmg"
   name "Stashling"
