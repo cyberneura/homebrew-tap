@@ -1,6 +1,6 @@
 cask "queryfolio" do
-  version "1.42.0"
-  sha256 "697b554ed00ffd77ac1d83d8bd8ffe9af3ac6d6bff74bd05359f85465d93f063"
+  version "1.42.1"
+  sha256 "5fbf76f4771430f5c5bdd6f99a5855bf6568e46fa7985134dd26e69a85d63b9a"
 
   url "https://github.com/cyberneura/queryfolio/releases/download/v#{version}/Queryfolio_#{version}_universal.dmg"
   name "Queryfolio"
