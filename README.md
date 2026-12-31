@@ -82,13 +82,13 @@ Lightweight terminal with a menu bar drop-down (macOS).
 brew install --cask cyberneura/tap/astragal
 ```
 
-### Killdeer
+### Hogtamer
 
 Finds runaway CPU processes and disconnected Chrome helpers, from the menu bar.
-Installs the `killdeer` command line tool alongside the app (macOS).
+Installs the `hogtamer` command line tool alongside the app (macOS).
 
 ```shell
-brew install --cask cyberneura/tap/killdeer
+brew install --cask cyberneura/tap/hogtamer
 ```
 
 ### Octetly
