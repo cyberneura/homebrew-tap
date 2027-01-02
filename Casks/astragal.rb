@@ -1,6 +1,6 @@
 cask "astragal" do
-  version "1.17.2"
-  sha256 "8c248e57cd2c4251ab2387155ca676a1c1f7af3eadc68e82385fd87929395fd5"
+  version "1.18.1"
+  sha256 "73fedbcfa3aa3e75a98099e8e614e9d3d0f03c447a328b5fcec58484535e4323"
 
   url "https://github.com/cyberneura/astragal/releases/download/v#{version}/Astragal_#{version}_universal.dmg"
   name "Astragal"
